@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/skeptre/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/skeptre/LeetCode/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/skeptre/LeetCode/tree/master/0392-is-subsequence) |
+| [2299-strong-password-checker-ii](https://github.com/skeptre/LeetCode/tree/master/2299-strong-password-checker-ii) |
 ## Hash Table
 |  |
 | ------- |
