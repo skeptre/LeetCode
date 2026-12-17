@@ -19,6 +19,7 @@ Solutions are pushed here automatically with [LeetHub v2](https://github.com/aru
 | [0169-majority-element](https://github.com/skeptre/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/skeptre/LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/skeptre/LeetCode/tree/master/0217-contains-duplicate) |
+| [0682-baseball-game](https://github.com/skeptre/LeetCode/tree/master/0682-baseball-game) |
 ## Math
 |  |
 | ------- |
@@ -86,4 +87,9 @@ Solutions are pushed here automatically with [LeetHub v2](https://github.com/aru
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/skeptre/LeetCode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/skeptre/LeetCode/tree/master/0682-baseball-game) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/skeptre/LeetCode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
